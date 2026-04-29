@@ -1,0 +1,39 @@
+Removed Pin From Net: NetName=NetJ1_A5 Pin=J1-A5
+Removed Pin From Net: NetName=PA12 Pin=J1-A6
+Removed Pin From Net: NetName=PA11 Pin=J1-A7
+Removed Pin From Net: NetName=NetJ1_B5 Pin=J1-B5
+Removed Pin From Net: NetName=PA12 Pin=J1-B6
+Removed Pin From Net: NetName=PA11 Pin=J1-B7
+Added Component: Designator=J1(USBC)
+Add component (AddParameter): Name = "Category"; Value = "USB Connectors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.octopart.com:443/USB4215-03-A-GCT-datasheet-188869092.pdf?src-supplier=TME"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.octopart.com:443/USB4215-03-A-GCT-datasheet-188869092.pdf?src-supplier=TME"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.octopart.com:443/USB4215-03-A-GCT-datasheet-188936008.pdf?src-supplier=TME"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.octopart.com:443/USB4215-03-A-GCT-datasheet-188936008.pdf?src-supplier=TME"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Global Connector Technology"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "USB4215-03-A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Orientation"; Value = "Horizontal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing"; Value = "1=0,52, 10=0,44, 25=0,4124, 50=0,3928, 100=0,374, 250=0,35052, 500=0,33376 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock"; Value = "13668"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number"; Value = "2073-USB4215-03-ACT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "2073-USB4215-03-ACT-ND"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J1-A1/B12
+Added Pin To Net: NetName=VBUS Pin=J1-A4/B9
+Added Pin To Net: NetName=NetJ1_A5 Pin=J1-A5
+Added Pin To Net: NetName=PA12 Pin=J1-A6
+Added Pin To Net: NetName=PA11 Pin=J1-A7
+Add Pin To Net: Unknown Pin: Pin J1-A9
+Add Pin To Net: Unknown Pin: Pin J1-A12
+Add Pin To Net: Unknown Pin: Pin J1-B1
+Add Pin To Net: Unknown Pin: Pin J1-B4
+Added Pin To Net: NetName=NetJ1_B5 Pin=J1-B5
+Added Pin To Net: NetName=PA12 Pin=J1-B6
+Added Pin To Net: NetName=PA11 Pin=J1-B7
+Added Pin To Net: NetName=NetJ1_P1 Pin=J1-P1
+Added Pin To Net: NetName=NetJ1_P1 Pin=J1-P2
+Added Pin To Net: NetName=NetJ1_P1 Pin=J1-P3
+Added Pin To Net: NetName=NetJ1_P1 Pin=J1-P4
+Added Member To Class: ClassName=Sheet1 Member=Component P2 Header 20

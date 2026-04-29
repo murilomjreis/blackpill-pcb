@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=GND Pin=U2-
+Change Component Footprint: Designator=U2 Old Footprint= New Footprint=W25Q32JVZPIQ
+Add Pin To Net: Unknown Pin: Pin J1-A9
+Add Pin To Net: Unknown Pin: Pin J1-A12
+Add Pin To Net: Unknown Pin: Pin J1-B1
+Add Pin To Net: Unknown Pin: Pin J1-B4
+Added Pin To Net: NetName=3.3V Pin=P2-9
+Added Pin To Net: NetName=3.3V Pin=U1-16
+Added Pin To Net: NetName=3.3V Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U2-9

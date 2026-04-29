@@ -1,0 +1,7 @@
+Add Pin To Net: Unknown Pin: Pin J1-A9
+Add Pin To Net: Unknown Pin: Pin J1-A12
+Add Pin To Net: Unknown Pin: Pin J1-B1
+Add Pin To Net: Unknown Pin: Pin J1-B4
+Change Net Name : Old Net Name=USB_DN New Net Name=USB_N
+Change Net Name : Old Net Name=USB_DP New Net Name=USB_P
+Added Differential Pair: Name=USB

@@ -1,0 +1,10 @@
+Change Component Description : Designator=U3 Old Description=Ldo, Fixed, 3.3V, 0.3A, -40 To 85Deg C Rohs Compliant: Yes New Description=Ldo, Fixed, 3.3V, 0.3A, -40 To 85Deg C Rohs Compliant: Yes |Diodes Inc. AP7343D-33FS4-7B
+Change Component Description : Designator=D4 Old Description=Schottky Diode Sod323 T&r 3K Rohs Compliant: Yes New Description=Schottky Diode Sod323 T&r 3K Rohs Compliant: Yes |Diodes Inc. BAT54WS-7-F
+Change Component Description : Designator=SW1 Old Description=Tactile Switch, 0.05A, 16Vdc, 260Gf, Smd Rohs Compliant: Yes New Description=Tactile Switch, 0.05A, 16Vdc, 260Gf, Smd Rohs Compliant: Yes |Würth Elektronik 434123025826
+Change Component Description : Designator=SW2 Old Description=Tactile Switch, 0.05A, 16Vdc, 260Gf, Smd Rohs Compliant: Yes New Description=Tactile Switch, 0.05A, 16Vdc, 260Gf, Smd Rohs Compliant: Yes |Würth Elektronik 434123025826
+Change Component Description : Designator=SW3 Old Description=Tactile Switch, 0.05A, 16Vdc, 260Gf, Smd Rohs Compliant: Yes New Description=Tactile Switch, 0.05A, 16Vdc, 260Gf, Smd Rohs Compliant: Yes |Würth Elektronik 434123025826
+Add Pin To Net: Unknown Pin: Pin J1-A9
+Add Pin To Net: Unknown Pin: Pin J1-A12
+Add Pin To Net: Unknown Pin: Pin J1-B1
+Add Pin To Net: Unknown Pin: Pin J1-B4
+Add Pin To Net: Unknown Pin: Pin U2-GND

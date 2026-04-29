@@ -1,0 +1,53 @@
+Altium Designer Pick and Place Locations
+C:\Faculdade\Altium\assignment5-blackpill-routing-corrections-Murilo-Manoel-1\Bluepill\Project Outputs for Bluepill\Pick Place\Pick Place for PCB1(NoFitted).txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       13/04/26
+Time:       21:16
+Revision:   d2a67b4cdd085a037946226f3245e4bc876ce353
+Variant:    NoFitted
+Units used: mil
+
+Designator Comment       Layer    Footprint            Center-X(mil) Center-Y(mil) Rotation Description                                                                                   
+Y2         "25MHz 9pF"   TopLayer CRYSTAL_25MHz        372.638       106.457       270      "Crystal 25MHz 9pF 4-Pin 1637B2 T/R"                                                          
+SW3        434133025816  TopLayer KEYS                 -413.386      124.016       180      "Tactile Switch, 0.05A, 16Vdc, 160Gf, Smd Rohs Compliant: Yes |Würth Elektronik 434133025816" 
+SW2        434133025816  TopLayer KEYS                 -413.386      -141.732      180      "Tactile Switch, 0.05A, 16Vdc, 160Gf, Smd Rohs Compliant: Yes |Würth Elektronik 434133025816" 
+SW1        434133025816  TopLayer KEYS                 565.001       -89.999       0        "Tactile Switch, 0.05A, 16Vdc, 160Gf, Smd Rohs Compliant: Yes |Würth Elektronik 434133025816" 
+P2         Header20      TopLayer HEADER20             0.000         299.528       90       "CONN, HEADER, 20POS, 1ROW, 2.54MM; Available until stocks are exhausted"                     
+P1         Header20      TopLayer HEADER20             0.000         -299.528      90       "CONN, HEADER, 20POS, 1ROW, 2.54MM; Available until stocks are exhausted"                     
+C5         100nF         TopLayer CAP_100n_MURATA      -201.772      40.354        225      "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C4         100nF         TopLayer CAP_100n_MURATA      208.661       -51.181       45       "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+P3         "Header 4H"   TopLayer HEADER4_90           799.212       0.000         0        "Board Connector, 4 Contact(s), 1 Row(s), Male, Right Angle, Solder Terminal"                 
+U3         "5V -> 3.3V"  TopLayer REGULATOR_3.3V_5pins -669.291      26.575        180      "Ldo, Fixed, 3.3V, 0.3A, -40 To 85Deg C Rohs Compliant: Yes |Diodes Inc. AP7343D-33FS4-7B"    
+R8         5.1K          TopLayer R0402_5.1K_VISHAY    -737.205      -89.567       270      "Res Thick Film 0402 5.1K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                   
+R7         5.1K          TopLayer R0402_5.1K_VISHAY    -737.205      74.803        270      "Res Thick Film 0402 5.1K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                   
+C16        1uF           TopLayer CAP_1u_MURATA        -711.614      -153.543      180      "0402 1 uF 25 V ±20% Tolerance X5R SMT Multilayer Ceramic Capacitor"                          
+C3         100nF         TopLayer CAP_100n_MURATA      -52.165       -219.488      0        "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+J1         "USB type-C"  TopLayer USBC                 -874.016      0.000         270      "Usb Conn, Type 2.0 C, Rcpt, 16POS Rohs Compliant: Yes"                                       
+Y1         "32.768K 6pF" TopLayer CRYSTAL_32768        370.000       -100.118      90       "Crystal 0.032768MHz ±20ppm (Tol) 6pF Flexural 60000Ohm 2-Pin CSMD T/R"                       
+U1         STM32F411CEU6 TopLayer STM32F411CEU6        0.000         0.000         225      "MCU 32-bit ARM Cortex M4 RISC 512KB Flash 3.3V 48-Pin UFQFPN EP Frame"                       
+SB1        0             TopLayer R0402_0OHM_YAGEO     -625.000      120.000       0        "GENERAL PURPOSE CHIP RESISTOR Metal Glaze/thick Film, 0.0625W, 0ohm, Surface Mount, 0402"    
+R6         10K           TopLayer R0402_10K_VISHAY     -152.559      111.221       45       "Res Thick Film 0402 10K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                    
+R5         5.1K          TopLayer R0402_5.1K_VISHAY    705.000       -180.000      90       "Res Thick Film 0402 5.1K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                   
+R4         10K           TopLayer R0402_10K_VISHAY     -535.000      0.669         270      "Res Thick Film 0402 10K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                    
+R3         1.5K          TopLayer R0402_1.5K_VISHAY    698.819       149.606       90       "Res Thick Film 0402 1.5K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                   
+R2         10K           TopLayer R0402_10K_VISHAY     -380.000      0.000         270      "Res Thick Film 0402 10K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                    
+R1         330R          TopLayer R0402_330R_VISHAY    470.000       24.331        270      "Res Thick Film 0402 330 Ohm 5% 0.063W(1/16W) ±200ppm/C Pad SMD T/R"                          
+L1         "1KO 100Mhz"  TopLayer INDUCTOR             137.796       206.694       0        "Ferrite Beads Multi-Layer 1KOhm 25% 100MHz 0.1A 0.6Ohm DCR 0603 T/R"                         
+D4         BAT54WS-7-F   TopLayer SCHOTTKY_DIODE       -650.000      190.000       0        "Schottky Diode Sod323 T&r 3K Rohs Compliant: Yes |Diodes Inc. BAT54WS-7-F"                   
+D3         "Red LED"     TopLayer LED_RED              610.000       -195.000      0        "LED red 0603 wavelength 631nm light intensity 18~180mcd Front Mounting"                      
+D2         BAT54C        TopLayer DIODE_BAT54C         574.918       45.000        90       "Rectifier Diode Schottky 0.2A 5ns 3-Pin SOT-23 T/R / DIODE ARRAY SCHOTTKY 30V SOT23-3"       
+D1         "Blue LED"    TopLayer LED_BLUE             600.472       195.000       0        "LED blue 0603 wavelength 465~475nm light intensity 28~180mcd Front Mounting"                 
+C15        1uF           TopLayer CAP_1U_MURATA        -625.591      78.779        0        "0402 1 uF 25 V ±20% Tolerance X5R SMT Multilayer Ceramic Capacitor"                          
+C14        2.2uF         TopLayer CAP_2.2U_MURATA      -207.677      108.268       225      "10V 2.2uF X7S ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C13        12pF          TopLayer CAP_12P_MURATA       291.339       62.992        270      "0402 12 pF 50 V ±2% Tolerance C0G SMT Multilayer Ceramic Capacitor"                          
+C12        12pF          TopLayer CAP_12P_MURATA       291.339       143.702       90       "0402 12 pF 50 V ±2% Tolerance C0G SMT Multilayer Ceramic Capacitor"                          
+C11        4.3pF         TopLayer CAP_4.3P_MURATA      269.685       -173.859      270      "50V 4.3pF C0G 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                        
+C9         4.3pF         TopLayer CAP_4.3P_MURATA      269.685       -95.117       90       "50V 4.3pF C0G 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                        
+C8         100nF         TopLayer CAP_100N_MURATA      -275.000      125.001       90       "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C7         1uF           TopLayer CAP_1U_MURATA        190.945       165.354       180      "0402 1 uF 25 V ±20% Tolerance X5R SMT Multilayer Ceramic Capacitor"                          
+C6         100nF         TopLayer CAP_100N_MURATA      190.945       133.858       180      "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C2         100nF         TopLayer CAP_100N_MURATA      456.693       151.575       90       "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C1         100nF         TopLayer CAP_100N_MURATA      -450.000      0.000         270      "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
