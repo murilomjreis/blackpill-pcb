@@ -1,12 +1,12 @@
 Altium Designer Pick and Place Locations
-C:\Faculdade\Altium\assignment5-blackpill-routing-corrections-Murilo-Manoel-1\Bluepill\Project Outputs for Bluepill\Pick Place\Pick Place for PCB1.txt
+C:\Faculdade\Altium\assignment6-blackpill-morecorrections-Murilo-Manoel\Bluepill\Project Outputs for Bluepill\Pick Place\Pick Place for PCB1.txt
 
 ========================================================================================================================
 File Design Information:
 
-Date:       13/04/26
-Time:       21:16
-Revision:   d2a67b4cdd085a037946226f3245e4bc876ce353
+Date:       29/04/26
+Time:       12:06
+Revision:   0699036baac84b45269d2ae78cd6554a610bae21
 Variant:    No variations
 Units used: mil
 
@@ -17,14 +17,14 @@ SW2        434133025816  TopLayer    KEYS                 -413.386      -141.732
 SW1        434133025816  TopLayer    KEYS                 565.001       -89.999       0        "Tactile Switch, 0.05A, 16Vdc, 160Gf, Smd Rohs Compliant: Yes |Würth Elektronik 434133025816" 
 P2         Header20      TopLayer    HEADER20             0.000         299.528       90       "CONN, HEADER, 20POS, 1ROW, 2.54MM; Available until stocks are exhausted"                     
 P1         Header20      TopLayer    HEADER20             0.000         -299.528      90       "CONN, HEADER, 20POS, 1ROW, 2.54MM; Available until stocks are exhausted"                     
-C5         100nF         TopLayer    CAP_100n_MURATA      -201.772      40.354        225      "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
-C4         100nF         TopLayer    CAP_100n_MURATA      208.661       -51.181       45       "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C5         4.7uF         TopLayer    CAP_4.7u_MURATA      -201.772      40.354        225      "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C4         4.7uF         TopLayer    CAP_4.7u_MURATA      208.661       -51.181       45       "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
 P3         "Header 4H"   TopLayer    HEADER4_90           799.212       0.000         0        "Board Connector, 4 Contact(s), 1 Row(s), Male, Right Angle, Solder Terminal"                 
 U3         "5V -> 3.3V"  TopLayer    REGULATOR_3.3V_5pins -669.291      26.575        180      "Ldo, Fixed, 3.3V, 0.3A, -40 To 85Deg C Rohs Compliant: Yes |Diodes Inc. AP7343D-33FS4-7B"    
 R8         5.1K          TopLayer    R0402_5.1K_VISHAY    -737.205      -89.567       270      "Res Thick Film 0402 5.1K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                   
 R7         5.1K          TopLayer    R0402_5.1K_VISHAY    -737.205      74.803        270      "Res Thick Film 0402 5.1K Ohm 5% 1/16W ±200ppm/°C Molded SMD SMD Paper T/R"                   
 C16        1uF           TopLayer    CAP_1u_MURATA        -711.614      -153.543      180      "0402 1 uF 25 V ±20% Tolerance X5R SMT Multilayer Ceramic Capacitor"                          
-C3         100nF         TopLayer    CAP_100n_MURATA      -52.165       -219.488      0        "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
+C3         4.7uF         TopLayer    CAP_4.7u_MURATA      -52.165       -219.488      0        "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
 U2         W25Q32JVZPIQ  BottomLayer W25Q32JVZPIQ         -393.700      19.685        90       "NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 32M-bit 4M x 8 6ns 8-Pin WSON EP Tube"    
 C10        100nF         BottomLayer CAP_100N_MURATA      -542.322      0.000         90       "25V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                   
 J1         "USB type-C"  TopLayer    USBC                 -874.016      0.000         270      "Usb Conn, Type 2.0 C, Rcpt, 16POS Rohs Compliant: Yes"                                       
